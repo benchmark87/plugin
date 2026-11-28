@@ -71,7 +71,7 @@ Vergleiche sind erwünscht, etwa mit dem Branchendurchschnitt oder einer Alterna
 
 ## 9. Währung
 
-Gezeigt wird CHF oder EUR, abhängig vom Standort der Lesenden. Werte in der jeweils anderen Währung als der Berichtswährung sind umgerechnet und entsprechend gekennzeichnet (Abschnitt 6). Die technische Erkennung des Standorts wird in Teil 7 zusammen mit dem Datenschutz geklärt.
+Gezeigt wird CHF oder EUR, abhängig vom Standort der Lesenden. Die Voreinstellung folgt der Sprach- und Regionseinstellung des Browsers, und ein sichtbarer Umschalter CHF/EUR erlaubt den Wechsel. Auf eine Standorterkennung über die IP-Adresse wird verzichtet, weil sie bei einer statischen Microsite einen externen Dienst bräuchte, an den die IP-Adressen der Lesenden gingen. Werte in der jeweils anderen Währung als der Berichtswährung sind umgerechnet und entsprechend gekennzeichnet (Abschnitt 6).
 
 ## 10. Freigabe
 
@@ -87,7 +87,7 @@ Vier-Augen-Prinzip im Unternehmen, wie für alle anderen Aussagen, ausdrücklich
 | 6.4 | Vermiedene Emissionen | Entschieden: zum Start nicht |
 | 6.5 | Vergleiche | Entschieden: ja, mit strenger Prüfung |
 | 6.6 | Fehlende Daten | Entschieden: Ebene bleibt leer, Lücke wird ausgewiesen |
-| 6.7 | Währung | Entschieden: CHF oder EUR nach Standort der Lesenden; Erkennung offen (Teil 7) |
-| 6.8 | Externe Kosten | Entschieden: ja; Quelle der Kostensätze offen |
+| 6.7 | Währung | Entschieden: CHF oder EUR, Voreinstellung nach Browser, Umschalter, keine IP-Erkennung |
+| 6.8 | Externe Kosten | Entschieden: ja. Offen: Quelle der Kostensätze (Kandidat: Methodenkonvention des Umweltbundesamts) |
 | 6.9 | Freigabe | Entschieden: Vier-Augen-Prinzip |
 | 6.10 | Übertragung auf andere Linsen | Entschieden: ja, Investor und Mitarbeitende |

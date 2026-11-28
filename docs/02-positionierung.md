@@ -112,7 +112,7 @@ Diese drei eignen sich als **interne Testfälle mit öffentlichen Berichten**, o
 |---|---|---|
 | 1.1 | Zuerst DACH-kotierte Unternehmen, weltweit später | Entschieden: ja |
 | 1.2 | Sprachen | Entschieden: Deutsch und Englisch |
-| 1.3 | Bezifferbarer Nutzen: welche Hypothesen im Test prüfen? | Offen, wird im Pilotplan (Teil 7) festgelegt |
+| 1.3 | Bezifferbarer Nutzen: welche Hypothesen im Test prüfen? | Entschieden: Messgrössen im Pilotplan (Teil 7) |
 | 1.4 | Erlösform | Entschieden: Arbeitshypothese aus Abschnitt 7, mit Gratis-Testversion vorab |
 | 1.5 | Zeit- und Geldbudget für die nächsten zwölf Monate | Offen, Zeitplan so schnell wie möglich |
 | 1.6 | Repository und Produktname | Repository `benchmark87/plugin`, Name später |
