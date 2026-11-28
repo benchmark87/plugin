@@ -1,0 +1,18 @@
+# Stakeholder-spezifische Nachhaltigkeitskommunikation (Produktname offen)
+
+Konzeptphase, noch kein Code.
+
+Werkzeug, das Nachhaltigkeitsaussagen aus Berichten und Websites in ein belegtes Claim-Register zerlegt, pro Stakeholder die relevanten Aussagen im Corporate Design des Unternehmens darstellt und dieselbe Basis für eine kritische Greenwashing- und Lückenprüfung nutzt.
+
+Die Methodik wird unter Creative Commons mit Namensnennung (CC BY 4.0) veröffentlicht.
+
+## Konzept
+
+- [Outline v0.1](docs/01-outline.md)
+- [Teil 1: Positionierung und Geschäftsmodell](docs/02-positionierung.md)
+- Teil 2: Linsen-Spezifikation (folgt)
+- Teil 3: Prüfregelwerk (folgt)
+- Teil 4: Claim-Modell (folgt)
+- Teil 5: Interface-Konzept (folgt)
+- Teil 6: Methodik «Was bewirkt mein Franken?» (folgt)
+- Teil 7: Betrieb, Rahmen und Pilotplan (folgt)
