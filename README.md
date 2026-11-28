@@ -10,7 +10,7 @@ Die Methodik wird unter Creative Commons mit Namensnennung (CC BY 4.0) veröffen
 
 - [Outline v0.1](docs/01-outline.md)
 - [Teil 1: Positionierung und Geschäftsmodell](docs/02-positionierung.md)
-- Teil 2: Linsen-Spezifikation (folgt)
+- [Teil 2: Linsen-Spezifikation (Entwurf)](docs/03-linsen.md)
 - Teil 3: Prüfregelwerk (folgt)
 - Teil 4: Claim-Modell (folgt)
 - Teil 5: Interface-Konzept (folgt)
