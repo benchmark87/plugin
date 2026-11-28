@@ -50,7 +50,7 @@ Bewusst ohne eigene Linse: **Ratingagenturen** (sie werten den vollständigen Be
 
 ### 3.2 Geschäftskunde (B2B)
 
-Eigene Linse, separat von der Kundenlinse. Spezifikation folgt.
+Eigene Linse, separat von der Kundenlinse. Kommt nicht zum Start, Spezifikation folgt mit der späteren Ausbaustufe.
 
 ### 3.3 Investor
 
@@ -89,11 +89,21 @@ Gemessen wird, ob die Untergruppen ihre Sicht als passender empfinden als eine g
 
 ### 3.5 Stille Stakeholder: Natur
 
-Spiegel für Verwaltungsrat und NGOs. Zum Start optional. Inhaltliche Spezifikation folgt.
+**Zweck:** Spiegel für Verwaltungsrat und NGOs. Zum Start optional.
+
+**Leitfrage:** Was entnimmt das Unternehmen der Natur, was verändert es, was gibt es zurück?
+
+**Inhalte:** berichtete Auswirkungen auf Klima, Biodiversität, Wasser, Boden und Ressourcen sowie die Abhängigkeiten des Geschäftsmodells von der Natur. Einordnung gegenüber den planetaren Grenzen (ökologische Decke des Doughnut) als Orientierung. Einen Anteil des Unternehmens an einer planetaren Grenze berechnet die Linse nur, wenn das Unternehmen dafür selbst eine anerkannte Methode nutzt.
 
 ### 3.6 Stille Stakeholder: Zukünftige Generationen
 
-Spiegel für Verwaltungsrat und NGOs. Zum Start optional. Inhaltliche Spezifikation folgt.
+**Zweck:** Spiegel für Verwaltungsrat und NGOs. Zum Start optional.
+
+**Leitfrage:** Welche Handlungsspielräume hinterlässt das Unternehmen?
+
+**Inhalte:** langfristige Ziele und Pfad dorthin, Lock-in-Effekte durch langlebige Anlagen oder Infrastruktur, Übereinstimmung von Investitionen und Zielen, Bezug zum sozialen Fundament des Doughnut (etwa Bildung, Gesundheit, Arbeit).
+
+Für beide Linsen gilt die Grundregel aus Abschnitt 1: Sie zeigen, was das Unternehmen berichtet. Wo der Bericht schweigt, wird die Lücke ausgewiesen.
 
 ## 4. Formate
 
@@ -118,5 +128,5 @@ Zum Start lädt jede öffentliche Linse zum Dialog ein. Die Rückmeldungen gehen
 | 2.2 | Feinheit der Unterteilung | Entschieden: eine Linse pro Gruppe, Test mit drei Investoren-Untergruppen |
 | 2.3 | Aufnahme von Banken, Versicherern, Ratingagenturen, Gewerkschaften, Wissenschaft | Entschieden: siehe Katalog in Abschnitt 2 |
 | 2.4 | Interne Zahlen im Briefing für CFO, Geschäftsleitung und Verwaltungsrat | Entschieden: ja, mit den Anforderungen in Abschnitt 3.4 |
-| 2.5 | Inhaltlicher Aufbau der Linsen Natur und Zukünftige Generationen | Offen |
-| 2.6 | Spezifikation der B2B-Linse | Offen |
+| 2.5 | Inhaltlicher Aufbau der Linsen Natur und Zukünftige Generationen | Entschieden: siehe Abschnitte 3.5 und 3.6 |
+| 2.6 | Spezifikation der B2B-Linse | Verschoben auf die spätere Ausbaustufe |
