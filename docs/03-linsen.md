@@ -1,6 +1,6 @@
 # Teil 2: Linsen-Spezifikation
 
-Stand: 28. November 2026, Entwurf aus dem Interview. Die Auswahl der Linsen für den Start (Abschnitt 2) ist noch offen. Konzeptdokument, kein Code.
+Stand: 28. November 2026, aus dem Interview. Konzeptdokument, kein Code.
 
 ## 1. Grundregeln für alle Linsen
 
@@ -18,7 +18,25 @@ Stand: 28. November 2026, Entwurf aus dem Interview. Die Auswahl der Linsen für
 
 ## 2. Katalog der Linsen
 
-Offen: Auswahl für den Start, Feinheit der Unterteilung, Aufnahme der neuen Kandidaten. Siehe Abschnitt 6.
+Zwölf Linsen bilden den Baukasten. Pro Unternehmen wird daraus nach Geschäftsmodell und Stakeholder-Landkarte ausgewählt und benannt.
+
+| Bereich | Linse | Einsatz |
+|---|---|---|
+| Markt | Kundin, Kunde (B2C bzw. Endkundschaft) | Start |
+| Markt | Geschäftskunde (B2B) | später |
+| Kapital | Investor, mit Test von drei Untergruppen | Start |
+| Kapital | Banken und Versicherer | später |
+| Intern | CFO, Geschäftsleitung, Verwaltungsrat | Start, internes Briefing |
+| Intern | Mitarbeitende, Talente, Arbeitnehmervertretung | später |
+| Wertschöpfung | Lieferanten | später |
+| Gesellschaft | NGOs, Zivilgesellschaft, Medien, Wissenschaft | später |
+| Gesellschaft | Gemeinde, Region | später |
+| Stille Stakeholder | Natur | optional zum Start |
+| Stille Stakeholder | Zukünftige Generationen | optional zum Start |
+
+Bewusst ohne eigene Linse: **Ratingagenturen** (sie werten den vollständigen Bericht aus) und **Behörden** (für sie ist der vollständige Bericht die richtige Sicht).
+
+**Feinheit.** Grundsätzlich eine Linse pro Gruppe. Unterlinsen kommen erst, wenn das Feedback zeigt, dass eine Gruppe zu breit ist. Ausnahme ist der Test bei der Investorenlinse (Abschnitt 3.3).
 
 ## 3. Spezifikation der bisher beantworteten Linsen
 
@@ -42,6 +60,16 @@ Eigene Linse, separat von der Kundenlinse. Spezifikation folgt.
 
 **Peer-Vergleich:** gegen die Branchenpeers aus dem jeweiligen Rating. Schneidet das Unternehmen schlecht ab, wird das so gezeigt. Werte nur aus öffentlich zugänglichen Quellen oder mit Lizenz, mit Quellenangabe pro Wert.
 
+**Test mit drei Untergruppen.** Im Testlauf wird geprüft, ob eine Unterteilung gegenüber einer einzigen Investorenlinse einen erkennbaren Mehrwert bringt.
+
+| Untergruppe | Leitfrage | Schwerpunkt |
+|---|---|---|
+| Impact-Investor | Welche Wirkung erzielt das Unternehmen, und ist sie dem Geschäftsmodell zuzurechnen? | Positive und negative Auswirkungen, Wirkungslogik des Geschäftsmodells, Taxonomie-Anteile, Zielerreichung |
+| Portfoliomanager | Wo steht das Unternehmen auf einen Blick, und wo liegen Risiken? | Rating-Position gegenüber Peers, Kontroversen, Transitionsrisiken, kurze Zusammenfassung |
+| ESG-Analyst | Wie belastbar und vergleichbar sind die Daten? | Kennzahlen mit Zeitreihen, Methodik, Datenabdeckung, Prüfungsumfang (Assurance), Verweis auf Rahmenwerk und Indextabellen |
+
+Gemessen wird, ob die Untergruppen ihre Sicht als passender empfinden als eine gemeinsame Investorensicht. Fällt der Unterschied gering aus, bleibt es bei einer Linse.
+
 ### 3.4 CFO, Geschäftsleitung und Verwaltungsrat
 
 **Eine gemeinsame Linse** für CFO, Geschäftsleitung und Verwaltungsrat.
@@ -51,6 +79,13 @@ Eigene Linse, separat von der Kundenlinse. Spezifikation folgt.
 **Handlungsoptionen:** zu jedem wesentlichen Risiko und jeder wesentlichen Chance Optionen mit Kosten und Nutzen, ausdrücklich inklusive der Option Nichtstun.
 
 **Form:** intern, als Briefing im Corporate Design des Unternehmens. Keine öffentliche Sicht.
+
+**Interne Daten.** Diese Linse darf als einzige auch unveröffentlichte interne Zahlen des Unternehmens verwenden, weil die Beträge des Business Case selten im Bericht stehen. Daraus folgen vier Anforderungen:
+
+- Interne Angaben werden im Claim-Register als eigene Klasse «intern» geführt, mit Quelle und Freigabe wie alle anderen Claims. Die Rückführbarkeit gilt auch hier.
+- Claims der Klasse «intern» können technisch nie in eine öffentliche Linse gelangen. Diese Trennung ist nicht konfigurierbar.
+- Die Daten stellt das Unternehmen bereit. Dafür braucht es eine Vertraulichkeitsvereinbarung und Regeln zu Datenhaltung und Löschung (Teil 7).
+- Beträge werden mit Annahmen und Bandbreiten gezeigt, nicht als Punktwerte.
 
 ### 3.5 Stille Stakeholder: Natur
 
@@ -79,9 +114,9 @@ Zum Start lädt jede öffentliche Linse zum Dialog ein. Die Rückmeldungen gehen
 
 | Nr. | Frage | Status |
 |---|---|---|
-| 2.1 | Welche Linsen für den Start? | Offen, Katalogvorschlag im Interview |
-| 2.2 | Feinheit der Unterteilung (z. B. Investor-Typen) | Offen, hängt von 2.1 ab |
-| 2.3 | Aufnahme von Banken, Versicherern, Ratingagenturen, Gewerkschaften, Wissenschaft | Grundsätzlich ja, Zuschnitt offen |
-| 2.4 | Darf das interne Briefing für CFO, Geschäftsleitung und Verwaltungsrat auch unveröffentlichte interne Zahlen verwenden? Die Business-Case-Beträge stehen selten im Bericht. | Offen |
+| 2.1 | Welche Linsen für den Start? | Entschieden: Kundin, Investor, CFO-Linse, stille Stakeholder optional |
+| 2.2 | Feinheit der Unterteilung | Entschieden: eine Linse pro Gruppe, Test mit drei Investoren-Untergruppen |
+| 2.3 | Aufnahme von Banken, Versicherern, Ratingagenturen, Gewerkschaften, Wissenschaft | Entschieden: siehe Katalog in Abschnitt 2 |
+| 2.4 | Interne Zahlen im Briefing für CFO, Geschäftsleitung und Verwaltungsrat | Entschieden: ja, mit den Anforderungen in Abschnitt 3.4 |
 | 2.5 | Inhaltlicher Aufbau der Linsen Natur und Zukünftige Generationen | Offen |
 | 2.6 | Spezifikation der B2B-Linse | Offen |
