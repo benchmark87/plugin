@@ -1,6 +1,6 @@
 # Teil 3: Prüfregelwerk
 
-Stand: 28. November 2026, aus dem Interview vom selben Tag. Rechtsstand recherchiert am selben Tag aus Sekundärquellen (Kammern, Behörden, Kanzleien). Vor dem Einsatz sind die Gesetzestexte im Wortlaut zu prüfen. Konzeptdokument, kein Code. Vorschläge, die noch bestätigt werden müssen, sind mit **(Vorschlag)** markiert.
+Stand: 28. November 2026, aus dem Interview vom selben Tag. Rechtsstand recherchiert am selben Tag aus Sekundärquellen (Kammern, Behörden, Kanzleien). Vor dem Einsatz sind die Gesetzestexte im Wortlaut zu prüfen. Konzeptdokument, kein Code.
 
 ## 1. Zweck und Grenzen
 
@@ -66,15 +66,15 @@ Die Musterfamilien bauen auf bekannten Typologien auf, insbesondere den «Seven 
 
 ## 4. Bewertungsstufen
 
-Vorgabe aus dem Interview: fünf Stufen (Best Practice, konform, verbesserungswürdig, unvollständig belegt, unsicher). Weil daneben eine blockierende Stufe für Verstösse gebraucht wird, schlage ich sechs Stufen vor. **(Vorschlag)**
+Sechs Stufen: die fünf Stufen aus dem Interview (Best Practice, konform, verbesserungswürdig, unvollständig belegt, unsicher) und zusätzlich «nicht konform» als blockierende Stufe für Verstösse.
 
 | Stufe | Bedeutung | Folge für die Veröffentlichung |
 |---|---|---|
 | Best Practice | Belegt, konform und vorbildlich transparent | Freigabe; als Beispiel für Schulungen geeignet |
 | Konform | Belegt und konform | Freigabe |
 | Verbesserungswürdig | Zulässig, aber mit Schwächen, etwa bei der Transparenz | Veröffentlichung erlaubt, Verbesserungsvorschlag wird angezeigt |
-| Unvollständig belegt | Beleg vorhanden, deckt die Aussage aber nicht vollständig | Veröffentlichung mit dokumentierter Begründung erlaubt. Ausnahme: Klima- und Umweltaussagen in der Kundensicht werden blockiert, weil dort die Belegpflicht unmittelbar gilt **(Vorschlag)** |
-| Unsicher | Das Werkzeug kann nicht verlässlich urteilen | Blockiert, bis das Vier-Augen-Prinzip im Unternehmen entschieden hat **(Vorschlag)** |
+| Unvollständig belegt | Beleg vorhanden, deckt die Aussage aber nicht vollständig | Veröffentlichung mit dokumentierter Begründung erlaubt. Ausnahme: Klima- und Umweltaussagen in der Kundensicht werden blockiert, weil dort die Belegpflicht unmittelbar gilt |
+| Unsicher | Das Werkzeug kann nicht verlässlich urteilen | Blockiert, bis das Vier-Augen-Prinzip im Unternehmen entschieden hat |
 | Nicht konform | Verstoss gegen eine Rechtsregel oder fehlender Beleg | Blockiert |
 
 ## 5. Freigabe und Anfechtung
@@ -83,17 +83,17 @@ Vorgabe aus dem Interview: fünf Stufen (Best Practice, konform, verbesserungsw�
 
 **Investorenlinse.** Zusätzlich gibt Investor Relations oder die Rechtsabteilung frei. So ist sichergestellt, dass Umformulierungen keine neuen oder anders gewichteten Informationen erzeugen, die nicht allen Marktteilnehmenden zugänglich sind.
 
-**Anfechtung.** Ein Unternehmen kann jeden Befund anfechten, etwa mit einem neuen Beleg oder einer Begründung. Die Anfechtung wird im Änderungsprotokoll dokumentiert, der Claim neu geprüft, und das Ergebnis samt Begründung bleibt nachvollziehbar. Ein Befund «nicht konform» lässt sich nur durch einen neuen Beleg oder eine geänderte Aussage aufheben, nicht durch eine blosse Entscheidung. **(Vorschlag)**
+**Anfechtung.** Ein Unternehmen kann jeden Befund anfechten, etwa mit einem neuen Beleg oder einer Begründung. Die Anfechtung wird im Änderungsprotokoll dokumentiert, der Claim neu geprüft, und das Ergebnis samt Begründung bleibt nachvollziehbar. Ein Befund «nicht konform» lässt sich nur durch einen neuen Beleg oder eine geänderte Aussage aufheben, nicht durch eine blosse Entscheidung.
 
 ## 6. Belege
 
 **Akzeptierte Belegarten:** extern geprüfte Angaben (Limited oder Reasonable Assurance), interne Daten, Zertifikate und Labels Dritter, Methodenberichte und Studien.
 
-**Gewichtung (Vorschlag):** Reasonable Assurance vor Limited Assurance vor Zertifikat eines unabhängigen Dritten vor Methodenbericht oder Studie vor internen Daten ohne externe Prüfung. Je grösser die Tragweite einer Aussage, desto höher muss der Beleg in dieser Reihenfolge stehen. Eine Klimaaussage in der Kundensicht braucht mindestens einen nachvollziehbaren Methodenbericht.
+**Gewichtung:** Reasonable Assurance vor Limited Assurance vor Zertifikat eines unabhängigen Dritten vor Methodenbericht oder Studie vor internen Daten ohne externe Prüfung. Je grösser die Tragweite einer Aussage, desto höher muss der Beleg in dieser Reihenfolge stehen. Eine Klimaaussage in der Kundensicht braucht mindestens einen nachvollziehbaren Methodenbericht.
 
-**Alter von Belegen:** offen. Vorschlag als Ausgangspunkt: Eine Aussage gilt als aktuell, solange kein neuerer Bericht vorliegt und das Ende der Berichtsperiode nicht mehr als 18 Monate zurückliegt. Danach wird sie als «veraltet» markiert und eingestuft wie «verbesserungswürdig». **(Vorschlag)**
+**Alter von Belegen:** Eine Aussage gilt als aktuell, solange kein neuerer Bericht vorliegt und das Ende der Berichtsperiode nicht mehr als 18 Monate zurückliegt. Danach wird sie als «veraltet» markiert und eingestuft wie «verbesserungswürdig».
 
-**Zukunftsaussagen** wie «Netto-Null bis 2040». Genannt wurden: Transitionsplan, Zwischenziele, SBTi-Validierung, zugeordnete Investitionen, Fortschrittsnachweis. Vorschlag für die Zuordnung zu den Stufen **(Vorschlag)**:
+**Zukunftsaussagen** wie «Netto-Null bis 2040». Zuordnung der Belege zu den Stufen:
 
 | Vorhanden | Stufe |
 |---|---|
@@ -104,13 +104,13 @@ Vorgabe aus dem Interview: fünf Stufen (Best Practice, konform, verbesserungsw�
 
 ## 7. Besondere Aussagetypen
 
-**Kompensation.** Je nach Ausmass nicht konform oder verbesserungswürdig. Vorschlag für die Abgrenzung **(Vorschlag)**:
+**Kompensation.** Je nach Ausmass nicht konform oder verbesserungswürdig:
 
 - Aussagen auf Produktebene, die eine neutrale, verringerte oder positive Klimawirkung mit Kompensation begründen: nicht konform (ECGT).
 - Aussagen auf Unternehmensebene, die Kompensation einbeziehen und Reduktion, verbleibende Emissionen, Menge und Qualität der Zertifikate offenlegen: verbesserungswürdig.
 - Dieselben Aussagen ohne diese Offenlegung: nicht konform.
 
-**Ratings.** Bedingungen offen. Vorschlag: Eine Rating-Aussage braucht Agentur, Datum des Ratings, Skala, Vergleichsgruppe und Fundstelle. Fehlt eine Angabe, ist die Aussage verbesserungswürdig, fehlen Datum oder Agentur, ist sie nicht konform. **(Vorschlag)**
+**Ratings.** Eine Rating-Aussage braucht Agentur, Datum des Ratings, Skala, Vergleichsgruppe und Fundstelle. Fehlt eine Angabe, ist die Aussage verbesserungswürdig, fehlen Datum oder Agentur, ist sie nicht konform.
 
 **Vergleiche** mit Konkurrenz oder Branche werden besonders streng geprüft: Vergleichsgruppe, Methodik, Datenstand und Quelle müssen offengelegt sein.
 
@@ -118,7 +118,7 @@ Vorgabe aus dem Interview: fünf Stufen (Best Practice, konform, verbesserungsw�
 
 ## 8. Pflege des Regelwerks
 
-Das Regelwerk wird automatisch und laufend aktualisiert. Konkret bedeutet das **(Vorschlag)**:
+Das Regelwerk wird automatisch und laufend aktualisiert:
 
 1. Laufende Beobachtung der Rechtslage und der Rahmenwerke, etwa über einen wiederkehrenden Recherche-Radar.
 2. Neue Regeln oder geänderte Auslegungen werden von greenstarter bewertet und als neue Version des Regelwerks veröffentlicht. Diese Bewertung bleibt beim Menschen, weil Rechtsänderungen ausgelegt werden müssen.
@@ -126,20 +126,20 @@ Das Regelwerk wird automatisch und laufend aktualisiert. Konkret bedeutet das **
 
 ## 9. Feste Regeln und Modellurteil
 
-Offen, wird getestet. Vorschlag für den Testaufbau **(Vorschlag)**: Dieselbe Stichprobe von Claims aus den Testfällen wird dreifach beurteilt, nämlich mit festen Regeln, mit dem Urteil eines Sprachmodells auf Basis des Regelwerks und durch dich als Experten. Gemessen wird, wie oft feste Regeln und Modell mit deinem Urteil übereinstimmen, getrennt nach Musterfamilie. Daraus ergibt sich, welche Muster sich mit festen Regeln prüfen lassen (etwa Begriffslisten, fehlende Angaben bei Ratings) und welche ein Modellurteil brauchen (etwa versteckte Zielkonflikte, Teil als Ganzes). Modellurteile werden immer mit Begründung und Fundstelle ausgegeben, und wo das Modell unsicher ist, wird die Stufe «unsicher» vergeben statt geraten.
+Das Verhältnis wird im Pilot getestet. Testaufbau: Dieselbe Stichprobe von Claims aus den Testfällen wird dreifach beurteilt, nämlich mit festen Regeln, mit dem Urteil eines Sprachmodells auf Basis des Regelwerks und durch dich als Experten. Gemessen wird, wie oft feste Regeln und Modell mit deinem Urteil übereinstimmen, getrennt nach Musterfamilie. Daraus ergibt sich, welche Muster sich mit festen Regeln prüfen lassen (etwa Begriffslisten, fehlende Angaben bei Ratings) und welche ein Modellurteil brauchen (etwa versteckte Zielkonflikte, Teil als Ganzes). Modellurteile werden immer mit Begründung und Fundstelle ausgegeben, und wo das Modell unsicher ist, wird die Stufe «unsicher» vergeben statt geraten.
 
 ## 10. Offenheit des Regelwerks
 
 Das Regelwerk wird vollständig veröffentlicht, mit allen Mustern und Begriffslisten. Dass damit auch Umgehungsversuche erleichtert werden, wird in Kauf genommen. Die Wirkung beruht ohnehin auf der Belegpflicht und der Rückführbarkeit, nicht auf geheimen Regeln.
 
-## 11. Offene Punkte aus Teil 3
+## 11. Entscheide und offene Punkte aus Teil 3
 
 | Nr. | Frage | Status |
 |---|---|---|
-| 3.1 | «OR 965»: gemeint sind vermutlich Art. 964a ff. OR (Art. 965 OR definiert das Wertpapier). Oder ist eine andere Bestimmung gemeint? | Offen, Rückfrage |
-| 3.2 | Sechs statt fünf Stufen, mit «nicht konform» als blockierender Stufe | Vorschlag |
-| 3.3 | Blockierung von «unvollständig belegt» bei Klima- und Umweltaussagen in der Kundensicht und von «unsicher» bis zum Vier-Augen-Entscheid | Vorschlag |
-| 3.4 | Gewichtung der Belegarten und Höchstalter von Belegen | Vorschlag |
-| 3.5 | Stufen für Zukunftsaussagen, Kompensation und Ratings | Vorschlag |
-| 3.6 | Testaufbau feste Regeln gegenüber Modellurteil | Vorschlag, Teil des Pilotplans (Teil 7) |
+| 3.1 | Schweizer Berichtspflicht | Entschieden: Art. 964a ff. OR mit Klimaverordnung |
+| 3.2 | Bewertungsstufen | Entschieden: sechs Stufen |
+| 3.3 | Blockierung von «unvollständig belegt» (Klima- und Umweltaussagen in der Kundensicht) und «unsicher» | Entschieden |
+| 3.4 | Gewichtung der Belegarten und Höchstalter von Belegen | Entschieden |
+| 3.5 | Stufen für Zukunftsaussagen, Kompensation und Ratings | Entschieden |
+| 3.6 | Testaufbau feste Regeln gegenüber Modellurteil | Entschieden, wird Teil des Pilotplans (Teil 7) |
 | 3.7 | Partnerschaft mit einer Kanzlei | Später |
