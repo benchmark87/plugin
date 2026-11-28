@@ -17,3 +17,7 @@ Die Methodik wird unter Creative Commons mit Namensnennung (CC BY 4.0) veröffen
 - [Teil 5: Interface-Konzept](docs/06-interface.md)
 - [Teil 6: Methodik «Was bewirkt mein Franken?»](docs/07-methodik-franken.md)
 - [Teil 7: Betrieb, Rahmen und Pilotplan](docs/08-betrieb-pilot.md)
+
+## Methodik 1.0 (Phase 0, in Arbeit)
+
+- [Baustein 1: Prüfmuster P3 «Vagheit», Begriffsliste DE und EN](docs/methodik/p3-vage-begriffe.md) (Entwurf zur Durchsicht)
