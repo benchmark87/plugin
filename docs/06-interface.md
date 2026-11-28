@@ -124,4 +124,4 @@ Ein fiktives Unternehmen mit fiktivem Bericht, eigenem Corporate Design und alle
 | 5.13 | Dialog | Entschieden: Kontaktformular |
 | 5.14 | Weitere Formate | Entschieden: Skript, LinkedIn, Textbausteine für vier Kanäle |
 | 5.15 | Demo-Modus | Entschieden: ja |
-| 5.16 | Prüfstufen in der Lesesicht nicht zeigen, nur die Belegart | Vorschlag |
+| 5.16 | Prüfstufen in der Lesesicht | Entschieden: nur die Belegart ist sichtbar |

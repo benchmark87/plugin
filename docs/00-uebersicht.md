@@ -26,6 +26,7 @@ Ein Werkzeug, das Nachhaltigkeitsaussagen aus Berichten und Websites in ein bele
 | «Was bewirkt mein Franken?» | Vier Ebenen: Verteilung, Fussabdruck, positive Wirkung, externe Kosten; abgeleitete Werte gekennzeichnet | 6 |
 | Daten | Verarbeitung nur in CH und EU, Löschung sechs Monate nach Mandatsende | 7 |
 | Vorgehen | Stufe 1 als Plugin für greenstarter, Stufe 2 als Applikation; Pilot in sieben Phasen, Methodik zuerst | 1, 7 |
+| Zeitplan | 2 h pro Woche; Methodik bis Januar 2027, Plugin im Februar, Testfälle März bis April, Testlesende im Mai, erste Gratis-Testversionen ab Juni 2027 (Richtwerte) | 7 |
 
 ## Offene Punkte vor dem Bau
 
@@ -33,8 +34,7 @@ Diese Punkte blockieren den Start von Phase 0 und 1 nicht, müssen aber bis zur 
 
 | Nr. | Punkt | Spätestens bis |
 |---|---|---|
-| 1.5 / 7.10 | Zeit- und Geldbudget, daraus der Zeitplan | Vor Phase 0 |
-| 5.16 | Prüfstufen in der Lesesicht nicht zeigen, nur die Belegart (Vorschlag) | Phase 1 |
+| 1.5 | Geldbudget, etwa für Lizenzen von Ratingdaten oder Kontroversen-Datenbanken | Phase 3 |
 | 6.8 | Quelle der Kostensätze für externe Kosten | Phase 3 |
 | 7.1 | Verarbeitung mit Claude in CH und EU für interne Daten | Erstes Mandat mit internen Daten (Phase 6) |
 | 7.3 | Höhe der Haftungsbegrenzung | Phase 6 |

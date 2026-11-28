@@ -63,19 +63,21 @@ Interne Testfälle mit öffentlichen Berichten, ohne Beteiligung der Unternehmen
 
 ### 4.4 Phasen
 
-Ohne Daten, weil das Zeitbudget noch offen ist. Die Reihenfolge ist verbindlich, die Dauer folgt, sobald das Budget feststeht.
+**Zeitbudget:** 2 Stunden pro Woche durch dich. Ausarbeitung, Recherche und Bau übernimmt Claude. Deine Zeit geht in Entscheide, fachliche Durchsicht, das Expertenurteil für den Prüfungstest und die Koordination der Testlesenden. Die Dauer der Phasen richtet sich nach diesem Engpass.
 
-| Phase | Inhalt | Ergebnis |
-|---|---|---|
-| 0 | Methodische Grundlagen fertigstellen: Begriffslisten DE und EN, Linsen-Vorlagen, Standardgewichtung, Formulierung der Prüfregeln | Methodik Version 1.0 |
-| 1 | Plugin für Stufe 1 bauen, mit Demo-Unternehmen als erstem Testobjekt | Lauffähiges Plugin, Demo-Modus |
-| 2 | Testfall SAP | Kalibriertes Claim-Register |
-| 3 | Testfälle Lufthansa und Patagonia | Kalibriertes Prüfregelwerk |
-| 4 | Testlesende an FFHS, BFH und im Netzwerk | Messergebnisse, Entscheid zu Investoren-Untergruppen und Modellurteil |
-| 5 | Erste Gratis-Testversionen an anfragende Unternehmen | Rückmeldungen echter Nachhaltigkeitsverantwortlicher |
-| 6 | Erstes bezahltes Mandat | Bestätigung des Geschäftsmodells |
+| Phase | Inhalt | Ergebnis | Deine Zeit (Schätzung) | Zeitraum (Richtwert) |
+|---|---|---|---|---|
+| 0 | Methodische Grundlagen fertigstellen: Begriffslisten DE und EN, Linsen-Vorlagen, Standardgewichtung, Formulierung der Prüfregeln | Methodik Version 1.0 | rund 12 h | Dezember 2026 bis Januar 2027 |
+| 1 | Plugin für Stufe 1 bauen, mit Demo-Unternehmen als erstem Testobjekt | Lauffähiges Plugin, Demo-Modus | rund 8 h | Februar 2027 |
+| 2 | Testfall SAP | Kalibriertes Claim-Register | rund 6 h | März 2027 |
+| 3 | Testfälle Lufthansa und Patagonia, inklusive Expertenurteil für den Prüfungstest | Kalibriertes Prüfregelwerk | rund 12 h | März bis April 2027 |
+| 4 | Testlesende an FFHS, BFH und im Netzwerk | Messergebnisse, Entscheid zu Investoren-Untergruppen und Modellurteil | rund 8 h | Mai 2027, im Frühlingssemester |
+| 5 | Erste Gratis-Testversionen an anfragende Unternehmen | Rückmeldungen echter Nachhaltigkeitsverantwortlicher | rund 2 bis 3 h pro Testversion | ab Juni 2027 |
+| 6 | Erstes bezahltes Mandat | Bestätigung des Geschäftsmodells | Mandatszeit | zweites Halbjahr 2027 |
 
 Phase 0 ist bewusst vorangestellt: Die Methodik ist das Asset, das Plugin setzt sie um.
+
+**Zeit sparen.** Das Expertenurteil in Phase 3 ist der grösste Einzelposten. Es lässt sich mit einer kleinen, gezielt gezogenen Stichprobe von Claims begrenzen. Phase 4 lässt sich mit der Lehre verbinden, wenn die Beurteilung der Linsen als Übung in ein Modul passt. Die Semestertermine an FFHS und BFH sind dafür mit der Modulplanung abzustimmen.
 
 ## 5. Schulung
 
@@ -102,7 +104,7 @@ Phase 0 ist bewusst vorangestellt: Die Methodik ist das Asset, das Plugin setzt 
 | 7.7 | Reihenfolge der Testfälle | Entschieden: SAP, Lufthansa, Patagonia |
 | 7.8 | Testlesende | Entschieden |
 | 7.9 | Messgrössen | Entschieden |
-| 7.10 | Zeitbudget | Offen |
+| 7.10 | Zeitbudget | Entschieden: 2 h pro Woche, Zeitplan in Abschnitt 4.4 |
 | 7.11 | Schulungsformate | Offen |
 | 7.12 | Schulungsnachweis | Entschieden: Nachweis, kein Zertifikat |
 | 7.13 | Ort der Methodik | Entschieden: Website und öffentliches Repository |
