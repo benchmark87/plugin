@@ -42,7 +42,7 @@ Das Regelwerk wendet die Rahmenwerksregeln an, nach denen ein Unternehmen tatsä
 
 ## 3. Prüfmuster
 
-Die Musterfamilien bauen auf bekannten Typologien auf, insbesondere den «Seven Sins of Greenwashing» von TerraChoice (versteckte Zielkonflikte, fehlender Beleg, Vagheit, Irrelevanz, kleineres Übel, Unwahrheit, falsche Labels). Ergänzt werden Greenwishing und Greenhushing. Das häufigste Problem aus der Praxis ist mangelnde Transparenz, deshalb steht diese Familie an erster Stelle.
+Die Musterfamilien bauen auf bekannten Typologien auf, insbesondere den «Seven Sins of Greenwashing» von TerraChoice (versteckte Zielkonflikte, fehlender Beleg, Vagheit, Irrelevanz, kleineres Übel, Unwahrheit, falsche Labels). Ergänzt werden Greenwishing, Greenhushing und die Ziel-Kontinuität über die Jahre. Das häufigste Problem aus der Praxis ist mangelnde Transparenz, deshalb steht diese Familie an erster Stelle.
 
 | Nr. | Musterfamilie | Prüffrage | Bezug |
 |---|---|---|---|
@@ -61,6 +61,7 @@ Die Musterfamilien bauen auf bekannten Typologien auf, insbesondere den «Seven 
 | P13 | Balance | Fehlen in einer Sicht berichtete negative Auswirkungen oder Zielverfehlungen, die für diese Zielgruppe relevant sind? | Teil 2, Grundregeln |
 | P14 | Greenhushing | Werden belegte Fortschritte verschwiegen, kleingeredet oder so versteckt, dass die Zielgruppe sie nicht findet? | Befund mit Aufforderung zur besseren Kommunikation, blockiert nie |
 | P15 | Rahmenwerk | Stimmt die Aussage mit den Definitionen des Standards überein, nach dem berichtet wird? | Abschnitt 2.2 |
+| P16 | Ziel-Kontinuität | Wurde ein Ziel oder eine Zusage aus einem früheren Bericht still fallen gelassen oder ohne Begründung verändert? | Ergänzt aus Teil 4, Abschnitt 6 |
 
 **Vage Begriffe** (P3) werden im Bericht und in der Kundensicht beanstandet. In der Kundensicht ist der Massstab strenger, weil dort die ECGT unmittelbar greift.
 

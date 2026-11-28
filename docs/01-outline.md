@@ -62,7 +62,7 @@ Eine Regel gilt für alle Linsen: Die Auswahl darf nur nach Relevanz gewichten, 
 
 ## 5. Datenmodell im Kern
 
-Das Claim-Register ist das Herzstück. Alles andere sind Sichten darauf.
+Das Claim-Register ist das Herzstück. Alles andere sind Sichten darauf. Das vollständige Modell steht in Teil 4 (docs/05-claim-modell.md), das Beispiel hier ist überholt.
 
 ```yaml
 claim:

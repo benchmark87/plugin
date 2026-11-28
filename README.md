@@ -12,7 +12,7 @@ Die Methodik wird unter Creative Commons mit Namensnennung (CC BY 4.0) veröffen
 - [Teil 1: Positionierung und Geschäftsmodell](docs/02-positionierung.md)
 - [Teil 2: Linsen-Spezifikation](docs/03-linsen.md)
 - [Teil 3: Prüfregelwerk](docs/04-pruefregelwerk.md)
-- Teil 4: Claim-Modell (folgt)
+- [Teil 4: Claim-Modell](docs/05-claim-modell.md)
 - Teil 5: Interface-Konzept (folgt)
 - Teil 6: Methodik «Was bewirkt mein Franken?» (folgt)
 - Teil 7: Betrieb, Rahmen und Pilotplan (folgt)
